@@ -1,0 +1,6 @@
+{
+  "name": "MindBound 心界",
+  "description": "數位邊界守護工具 — 跨 App 連續瀏覽提醒、每日動態摘要過濾、大小帳隱私界線與社群邊界宣言卡。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
